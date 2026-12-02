@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-02",
+  "scope": "Reclassify the eight confirmed portfolio-audit findings without changing any project license grant.",
+  "decision": "Update the audit baseline to owner-authored source. Do not revert licenses or restore removed manifests.",
+  "reviewed": [
+    {
+      "repository": "styayur/Skimmer-Scraper",
+      "sourceCommit": "0786aa45d58f6d950674cbc75a8f68afb234dfc8",
+      "findings": [
+        "license-metadata",
+        "license-text",
+        "manifest-license-7ae45ad1",
+        "screenshot-reference"
+      ],
+      "classification": "owner-authored policy already published; audit baseline was stale",
+      "evidence": "PR #21 and docs/LICENSE-AUDIT.md record the owner's AGPL-3.0-only migration. Historical MIT remains in licenses/PROJECT-MIT-v0.2.0.txt and is not revoked. package.json is AGPL-3.0-only, GitHub metadata is AGPL-3.0, and LICENSE blob be3f7b28e564e7dd05eaf59d64adba1a4065ac0e is the standard AGPL text. README command blocks are unchanged and still match package scripts. The current title image is docs/game-off/en-US-title.png."
+    },
+    {
+      "repository": "styayur/calligra",
+      "sourceCommit": "7cab219b71c7fde63c23dd85222cd2bda805552f",
+      "findings": [
+        "manifest-missing",
+        "screenshot-reference",
+        "installation-review"
+      ],
+      "classification": "reasonable product change; audit paths were stale",
+      "evidence": "v0.9.0 removed apps/desktop/package.json from source and ships the web package plus Android APK. apps/web/package.json remains GPL-3.0-or-later. README no longer uses fenced commands; install paths are the Pages site, signed release APK, and docs/PWA_COMPANION.md. The referenced current image is docs/assets/screenshots/japanese-kana.png. docs/japanese-workbench.png remains in history and an implementation report, but is not the current README preview."
+    },
+    {
+      "repository": "styayur/siny",
+      "sourceCommit": "08792939d01a0c81932309865f6bcac34de4a933",
+      "findings": [
+        "installation-review"
+      ],
+      "classification": "documented commands match current source",
+      "evidence": "README still points at scripts/prepare_native.py and the hash-pinned sherpa 1.13.8 / ORT 1.28.3 archive named in docs/native-sdk.json. No license or screenshot policy change."
+    },
+    {
+      "repository": "styayur/musical-spinningtop",
+      "sourceCommit": "2d77f9766cdde89fd26213a2109a11ffd983b3f0",
+      "findings": [
+        "screenshot-reference"
+      ],
+      "classification": "reasonable product change; audit image path was stale",
+      "evidence": "README on 2d77f976 references docs/ui-sharing-review/desktop-en.png (blob 9f5806af4f8308cff42673758d1eca0874e3bf6b, 96027 bytes). It no longer references docs/assets/daily-card.png. No license change."
+    }
+  ],
+  "remainingOwnerDecisions": [
+    {
+      "repository": "styayur/V2Wpro",
+      "findings": [
+        "new-public-repository",
+        "topics"
+      ],
+      "evidence": "Public since 2026-11-27. Description exists. Topics are empty. Not added to the reviewed portfolio policy."
+    },
+    {
+      "repository": "styayur/Jielliuq",
+      "findings": [
+        "new-public-repository",
+        "description",
+        "topics"
+      ],
+      "evidence": "Public since 2026-11-30. GitHub description and topics are empty. README describes a 120 Hz surface-flight kernel. Not added to the reviewed portfolio policy and description was not invented beyond the README."
+    },
+    {
+      "repository": "styayur/pearlite727",
+      "findings": [
+        "new-public-repository",
+        "topics"
+      ],
+      "evidence": "Public since 2026-12-01. Description exists. Topics are empty. Not added to the reviewed portfolio policy."
+    }
+  ]
+}

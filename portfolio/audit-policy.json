@@ -16,14 +16,14 @@
       ],
       "manifestLicenses": [
         {
-          "path": "apps/desktop/package.json",
+          "path": "apps/web/package.json",
           "license": "GPL-3.0-or-later"
         }
       ],
-      "readmeCodeSha256": "dd3742596abcdba9cea83d63cbfa10c01bab18acd2042b7b2c6809c4688b6b42",
+      "readmeCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "visual": {
         "kind": "image",
-        "path": "docs/japanese-workbench.png"
+        "path": "docs/assets/screenshots/japanese-kana.png"
       },
       "npmDirectory": "apps/web"
     },
@@ -202,7 +202,7 @@
       "readmeCodeSha256": "6bb5a82ef5c5d327474a318211b8da05002bbdef740fa738df2cde09241d3c8d",
       "visual": {
         "kind": "image",
-        "path": "docs/assets/daily-card.png"
+        "path": "docs/ui-sharing-review/desktop-en.png"
       }
     },
     {
@@ -551,8 +551,8 @@
     {
       "repository": "styayur/Skimmer-Scraper",
       "repositoryId": 1450106896,
-      "licenseSpdx": "MIT",
-      "licenseSha": "02a545a1ed1e229c8be5785d3cd32ef7766b4209",
+      "licenseSpdx": "AGPL-3.0",
+      "licenseSha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
       "requiredFiles": [
         "README.md",
         "LICENSE",
@@ -561,13 +561,13 @@
       "manifestLicenses": [
         {
           "path": "package.json",
-          "license": "MIT"
+          "license": "AGPL-3.0-only"
         }
       ],
       "readmeCodeSha256": "fa312c3f91464ea11bf53ebfa303d5fdcf939a18c4627c63323a2e114cbc6d8a",
       "visual": {
         "kind": "image",
-        "path": "evidence/phase-4-v0.1.0-title.png"
+        "path": "docs/game-off/en-US-title.png"
       }
     },
     {
@@ -612,7 +612,7 @@
         "docs/native-sdk.json"
       ],
       "manifestLicenses": [],
-      "readmeCodeSha256": "d482a56f22e34691cc8deae73d3d5126c9453d3ba1f98313c8b74724be038ec3",
+      "readmeCodeSha256": "e603d7aece3e1e0018eb9237af44fb7f8cf3b9e52133776f5f186e371df3fb8e",
       "visual": {
         "kind": "text",
         "reason": "Reviewed source/build and offline model instructions for the Windows x64 alpha; README references no screenshot. No fabricated UI visual, device acceptance or legacy replacement claim."
