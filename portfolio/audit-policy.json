@@ -82,89 +82,6 @@
       }
     },
     {
-      "repository": "styayur/rhizomaybor",
-      "repositoryId": 1399208491,
-      "licenseSpdx": "MPL-2.0",
-      "licenseSha": "ee6256cdb62a765749a71aae3abea32884301cd1",
-      "requiredFiles": [
-        "README.md",
-        "LICENSE",
-        "README.zh-CN.md",
-        "CONTRIBUTING.md"
-      ],
-      "manifestLicenses": [
-        {
-          "path": "package.json",
-          "license": "MPL-2.0"
-        }
-      ],
-      "readmeCodeSha256": "834cabb22d4652a6f4c0aa6816cfd55a282fc2d8cdf39ffdd3f800de4a202d5c",
-      "visual": {
-        "kind": "image",
-        "path": "docs/assets/editor.png"
-      }
-    },
-    {
-      "repository": "styayur/ipa-first-tts",
-      "repositoryId": 1409449480,
-      "licenseSpdx": "GPL-3.0",
-      "licenseSha": "94a9ed024d3859793618152ea559a168bbcbb5e2",
-      "requiredFiles": [
-        "README.md",
-        "LICENSE",
-        "README.zh-CN.md",
-        "CONTRIBUTING.md"
-      ],
-      "manifestLicenses": [],
-      "readmeCodeSha256": "8e24bad70932a485f77774c7c03a6bdd1ceb8028aa4494085f182056367589fb",
-      "visual": {
-        "kind": "image",
-        "path": "outputs/desktop.png"
-      }
-    },
-    {
-      "repository": "styayur/LGXT-Assistant",
-      "repositoryId": 1362863720,
-      "licenseSpdx": "AGPL-3.0",
-      "licenseSha": "4a58c382f41858a22329ac960f6ab6b2b9a4ac33",
-      "requiredFiles": [
-        "README.md",
-        "LICENSE",
-        "README.zh-CN.md",
-        "CONTRIBUTING.md"
-      ],
-      "manifestLicenses": [],
-      "readmeCodeSha256": "9b0a75226aa38fc218f77e3f27895b5e3b5311f4163714e42bf44414aa04eb0c",
-      "visual": {
-        "kind": "image",
-        "path": "docs/screenshots/android-3.3.2-native-dashboard-fixture.png"
-      }
-    },
-    {
-      "repository": "styayur/local-context-engine",
-      "repositoryId": 1399679894,
-      "licenseSpdx": "MPL-2.0",
-      "licenseSha": "ee6256cdb62a765749a71aae3abea32884301cd1",
-      "requiredFiles": [
-        "README.md",
-        "LICENSE",
-        "README.zh-CN.md",
-        "CONTRIBUTING.md"
-      ],
-      "manifestLicenses": [
-        {
-          "path": "apps/desktop/package.json",
-          "license": "MPL-2.0"
-        }
-      ],
-      "readmeCodeSha256": "50b84911ad14e29f626b8bcc51627fa367bdec4be97d578e8e99b01f1c09a911",
-      "visual": {
-        "kind": "text",
-        "reason": "CLI output, documented workflow or upstream artwork; no invented runtime screenshot required."
-      },
-      "npmDirectory": "apps/desktop"
-    },
-    {
       "repository": "styayur/fitimart",
       "repositoryId": 1364395119,
       "licenseSpdx": "MPL-2.0",
@@ -185,245 +102,6 @@
       "visual": {
         "kind": "image",
         "path": "docs/evidence/live-feeds.png"
-      }
-    },
-    {
-      "repository": "styayur/musical-spinningtop",
-      "repositoryId": 1385662827,
-      "licenseSpdx": "AGPL-3.0",
-      "licenseSha": "1468d07c88d6a48dae9360ed0094955b54370224",
-      "requiredFiles": [
-        "README.md",
-        "LICENSE",
-        "README.zh-CN.md",
-        "CONTRIBUTING.md"
-      ],
-      "manifestLicenses": [],
-      "readmeCodeSha256": "6bb5a82ef5c5d327474a318211b8da05002bbdef740fa738df2cde09241d3c8d",
-      "visual": {
-        "kind": "image",
-        "path": "docs/ui-sharing-review/desktop-en.png"
-      }
-    },
-    {
-      "repository": "styayur/Nickspeare",
-      "repositoryId": 1386888456,
-      "licenseSpdx": "AGPL-3.0",
-      "licenseSha": "570d97a183f88ad02898c4279668b93e0657be71",
-      "requiredFiles": [
-        "README.md",
-        "LICENSE",
-        "CONTRIBUTING.md"
-      ],
-      "manifestLicenses": [],
-      "readmeCodeSha256": "652fe55355b2bd7c1dcbcc4e111fb42f0c66b365eb48cac37ef5f30cf24b8307",
-      "visual": {
-        "kind": "image",
-        "path": "docs/screenshot.png"
-      },
-      "reviewedReadmeCommit": "e0378f13b1dcf20426b157c73646c178e6e4dbde"
-    },
-    {
-      "repository": "styayur/OmniRoute-PS",
-      "repositoryId": 1401962528,
-      "licenseSpdx": "Apache-2.0",
-      "licenseSha": "6b0b1270ff0ca8f03867efcd09ba6ddb6392b1e1",
-      "requiredFiles": [
-        "README.md",
-        "LICENSE",
-        "README.zh-CN.md",
-        "CONTRIBUTING.md"
-      ],
-      "manifestLicenses": [],
-      "readmeCodeSha256": "4e574eee119719050132440ce5037b720fa37abc2cbdf053d92350b68fb20756",
-      "visual": {
-        "kind": "text",
-        "reason": "CLI output, documented workflow or upstream artwork; no invented runtime screenshot required."
-      }
-    },
-    {
-      "repository": "styayur/publishing-workbench",
-      "repositoryId": 1409472340,
-      "licenseSpdx": "AGPL-3.0",
-      "licenseSha": "0ad25db4bd1d86c452db3f9602ccdbe172438f52",
-      "requiredFiles": [
-        "README.md",
-        "LICENSE",
-        "README.zh-CN.md"
-      ],
-      "manifestLicenses": [
-        {
-          "path": "package.json",
-          "license": "AGPL-3.0-only"
-        }
-      ],
-      "readmeCodeSha256": "12bb02f9a1e9c32455468768435c8d37e1cfece189ad984c47fc4eeb085e41ea",
-      "visual": {
-        "kind": "image",
-        "path": "docs/assets/desktop-preview-v0.2.1.png"
-      }
-    },
-    {
-      "repository": "styayur/styayur",
-      "repositoryId": 1398635384,
-      "licenseSpdx": "CC-BY-4.0",
-      "licenseSha": "ac354f4cd1008bf46233aed5312cb3d7acb4f910",
-      "requiredFiles": [
-        "README.md",
-        "LICENSE"
-      ],
-      "manifestLicenses": [],
-      "readmeCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "visual": {
-        "kind": "not-required",
-        "reason": "Profile/redirect or preserved historical guide."
-      }
-    },
-    {
-      "repository": "styayur/styayur.github.io",
-      "repositoryId": 1362258046,
-      "licenseSpdx": "GPL-3.0",
-      "licenseSha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
-      "requiredFiles": [
-        "README.md",
-        "LICENSE",
-        "README.zh-CN.md"
-      ],
-      "manifestLicenses": [],
-      "readmeCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "visual": {
-        "kind": "not-required",
-        "reason": "Profile/redirect or preserved historical guide."
-      }
-    },
-    {
-      "repository": "styayur/TinySTT",
-      "repositoryId": 1402067510,
-      "licenseSpdx": "AGPL-3.0",
-      "licenseSha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
-      "requiredFiles": [
-        "README.md",
-        "LICENSE",
-        "README.zh-CN.md",
-        "CONTRIBUTING.md"
-      ],
-      "manifestLicenses": [],
-      "readmeCodeSha256": "95267741e993ba5d0f491cf628a9b5de9ade3224b14173da0f5d026ca1ab8c8d",
-      "visual": {
-        "kind": "text",
-        "reason": "CLI output, documented workflow or upstream artwork; no invented runtime screenshot required."
-      }
-    },
-    {
-      "repository": "styayur/TinyTTS",
-      "repositoryId": 1392894388,
-      "licenseSpdx": "GPL-3.0",
-      "licenseSha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
-      "requiredFiles": [
-        "README.md",
-        "LICENSE",
-        "README.zh-CN.md",
-        "CONTRIBUTING.md"
-      ],
-      "manifestLicenses": [],
-      "readmeCodeSha256": "dcdef34720b570b7d58a7bc524b41b872f267499d1bf03de8c160963a1a26cca",
-      "visual": {
-        "kind": "image",
-        "path": "docs/assets/tinytts.png"
-      }
-    },
-    {
-      "repository": "styayur/ogleans",
-      "repositoryId": 1409441558,
-      "licenseSpdx": "MPL-2.0",
-      "licenseSha": "ee6256cdb62a765749a71aae3abea32884301cd1",
-      "requiredFiles": [
-        "README.md",
-        "LICENSE",
-        "README.zh-CN.md",
-        "CONTRIBUTING.md"
-      ],
-      "manifestLicenses": [],
-      "readmeCodeSha256": "11ee4ac4a8b64bd86db2c3c20699ce3709a858903015bc6a225f0d523f5c6045",
-      "visual": {
-        "kind": "image",
-        "path": "docs/assets/extension-settings-v0.2.0-alpha.1.png"
-      }
-    },
-    {
-      "repository": "styayur/whinset",
-      "repositoryId": 1378504882,
-      "licenseSpdx": "MIT",
-      "licenseSha": "02a545a1ed1e229c8be5785d3cd32ef7766b4209",
-      "requiredFiles": [
-        "README.md",
-        "LICENSE",
-        "docs/README.zh-CN.md",
-        "CONTRIBUTING.md"
-      ],
-      "manifestLicenses": [],
-      "readmeCodeSha256": "12669c9e3b36ff4df9dc1bd1d2d92907686f9ca708dbfdadeb336023e51835ff",
-      "visual": {
-        "kind": "text",
-        "reason": "CLI output, documented workflow or upstream artwork; no invented runtime screenshot required."
-      }
-    },
-    {
-      "repository": "styayur/wutnet",
-      "repositoryId": 1409885379,
-      "licenseSpdx": "MIT",
-      "licenseSha": "69a72e050e0e1cc11bcdc4a7fdd5923b2a218b1a",
-      "requiredFiles": [
-        "README.md",
-        "LICENSE",
-        "docs/README.zh-CN.md",
-        "CONTRIBUTING.md"
-      ],
-      "manifestLicenses": [],
-      "readmeCodeSha256": "7ecd089bbbee16506c32cfecc338a88996697636bd7d832d25e4a6062bf216ad",
-      "visual": {
-        "kind": "text",
-        "reason": "CLI output, documented workflow or upstream artwork; no invented runtime screenshot required."
-      }
-    },
-    {
-      "repository": "styayur/trucli",
-      "repositoryId": 1431300746,
-      "licenseSpdx": "AGPL-3.0",
-      "licenseSha": "fe6b9036ba1818c79c15f802a586a9711ece2b97",
-      "requiredFiles": [
-        "README.md",
-        "LICENSE",
-        "README_zh-CN.md",
-        "CONTRIBUTING.md"
-      ],
-      "manifestLicenses": [],
-      "readmeCodeSha256": "38c19da49a23a33b83862e1b9cb76a582c8b5359842524176f38c6dfde778e53",
-      "visual": {
-        "kind": "text",
-        "reason": "Source and documented CLI or development workflows; no fabricated runtime screenshot or native acceptance claim."
-      }
-    },
-    {
-      "repository": "styayur/ripple",
-      "repositoryId": 1433866493,
-      "licenseSpdx": "MPL-2.0",
-      "licenseSha": "570135f7c18cc45c5a666d9370e4277c25ab08bc",
-      "requiredFiles": [
-        "README.md",
-        "LICENSE",
-        "CONTRIBUTING.md"
-      ],
-      "manifestLicenses": [
-        {
-          "path": "package.json",
-          "license": "MPL-2.0"
-        }
-      ],
-      "readmeCodeSha256": "751bc83fbb01badc55a0a3833db1de024269cf1fd6b2b31b26e1c202d0c9c933",
-      "visual": {
-        "kind": "image",
-        "path": "docs/screenshots/workspace-dark.png"
       }
     },
     {
@@ -469,6 +147,109 @@
       "npmDirectory": "apps/desktop"
     },
     {
+      "repository": "styayur/ipa-first-tts",
+      "repositoryId": 1409449480,
+      "licenseSpdx": "GPL-3.0",
+      "licenseSha": "94a9ed024d3859793618152ea559a168bbcbb5e2",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "README.zh-CN.md",
+        "CONTRIBUTING.md"
+      ],
+      "manifestLicenses": [],
+      "readmeCodeSha256": "8e24bad70932a485f77774c7c03a6bdd1ceb8028aa4494085f182056367589fb",
+      "visual": {
+        "kind": "image",
+        "path": "outputs/desktop.png"
+      }
+    },
+    {
+      "repository": "styayur/Jielliuq",
+      "repositoryId": 1477891960,
+      "licenseSpdx": "AGPL-3.0",
+      "licenseSha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "CHANGELOG.md",
+        "docs/START.md",
+        "package.json",
+        "package-lock.json"
+      ],
+      "manifestLicenses": [
+        {
+          "path": "package.json",
+          "license": "AGPL-3.0-only"
+        }
+      ],
+      "readmeCodeSha256": "bf06932fa4e2ca7527f194f12cadac9ff523e97fc2ae300c5128bb3ae1e0925e",
+      "visual": {
+        "kind": "text",
+        "reason": "The README points to the live static Lab and builder."
+      }
+    },
+    {
+      "repository": "styayur/LGXT-Assistant",
+      "repositoryId": 1362863720,
+      "licenseSpdx": "AGPL-3.0",
+      "licenseSha": "4a58c382f41858a22329ac960f6ab6b2b9a4ac33",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "README.zh-CN.md",
+        "CONTRIBUTING.md"
+      ],
+      "manifestLicenses": [],
+      "readmeCodeSha256": "9b0a75226aa38fc218f77e3f27895b5e3b5311f4163714e42bf44414aa04eb0c",
+      "visual": {
+        "kind": "image",
+        "path": "docs/screenshots/android-3.3.2-native-dashboard-fixture.png"
+      }
+    },
+    {
+      "repository": "styayur/local-context-engine",
+      "repositoryId": 1399679894,
+      "licenseSpdx": "MPL-2.0",
+      "licenseSha": "ee6256cdb62a765749a71aae3abea32884301cd1",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "README.zh-CN.md",
+        "CONTRIBUTING.md"
+      ],
+      "manifestLicenses": [
+        {
+          "path": "apps/desktop/package.json",
+          "license": "MPL-2.0"
+        }
+      ],
+      "readmeCodeSha256": "50b84911ad14e29f626b8bcc51627fa367bdec4be97d578e8e99b01f1c09a911",
+      "visual": {
+        "kind": "text",
+        "reason": "CLI output, documented workflow or upstream artwork; no invented runtime screenshot required."
+      },
+      "npmDirectory": "apps/desktop"
+    },
+    {
+      "repository": "styayur/musical-spinningtop",
+      "repositoryId": 1385662827,
+      "licenseSpdx": "AGPL-3.0",
+      "licenseSha": "1468d07c88d6a48dae9360ed0094955b54370224",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "README.zh-CN.md",
+        "CONTRIBUTING.md"
+      ],
+      "manifestLicenses": [],
+      "readmeCodeSha256": "6bb5a82ef5c5d327474a318211b8da05002bbdef740fa738df2cde09241d3c8d",
+      "visual": {
+        "kind": "image",
+        "path": "docs/ui-sharing-review/desktop-en.png"
+      }
+    },
+    {
       "repository": "styayur/mzk",
       "repositoryId": 1435188519,
       "licenseSpdx": "MIT",
@@ -486,26 +267,81 @@
       }
     },
     {
-      "repository": "styayur/vextessera",
-      "repositoryId": 1393107744,
+      "repository": "styayur/Nickspeare",
+      "repositoryId": 1386888456,
       "licenseSpdx": "AGPL-3.0",
-      "licenseSha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+      "licenseSha": "570d97a183f88ad02898c4279668b93e0657be71",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "CONTRIBUTING.md"
+      ],
+      "manifestLicenses": [],
+      "readmeCodeSha256": "652fe55355b2bd7c1dcbcc4e111fb42f0c66b365eb48cac37ef5f30cf24b8307",
+      "visual": {
+        "kind": "image",
+        "path": "docs/screenshot.png"
+      },
+      "reviewedReadmeCommit": "e0378f13b1dcf20426b157c73646c178e6e4dbde"
+    },
+    {
+      "repository": "styayur/ogleans",
+      "repositoryId": 1409441558,
+      "licenseSpdx": "MPL-2.0",
+      "licenseSha": "ee6256cdb62a765749a71aae3abea32884301cd1",
       "requiredFiles": [
         "README.md",
         "LICENSE",
         "README.zh-CN.md",
         "CONTRIBUTING.md"
       ],
+      "manifestLicenses": [],
+      "readmeCodeSha256": "11ee4ac4a8b64bd86db2c3c20699ce3709a858903015bc6a225f0d523f5c6045",
+      "visual": {
+        "kind": "image",
+        "path": "docs/assets/extension-settings-v0.2.0-alpha.1.png"
+      }
+    },
+    {
+      "repository": "styayur/OmniRoute-PS",
+      "repositoryId": 1401962528,
+      "licenseSpdx": "Apache-2.0",
+      "licenseSha": "6b0b1270ff0ca8f03867efcd09ba6ddb6392b1e1",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "README.zh-CN.md",
+        "CONTRIBUTING.md"
+      ],
+      "manifestLicenses": [],
+      "readmeCodeSha256": "4e574eee119719050132440ce5037b720fa37abc2cbdf053d92350b68fb20756",
+      "visual": {
+        "kind": "text",
+        "reason": "CLI output, documented workflow or upstream artwork; no invented runtime screenshot required."
+      }
+    },
+    {
+      "repository": "styayur/pearlite727",
+      "repositoryId": 1478679482,
+      "licenseSpdx": "NOASSERTION",
+      "licenseSha": "1c66b163627279553f7870f561fb9c0098670e35",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "CHANGELOG.md",
+        "package.json",
+        "package-lock.json"
+      ],
       "manifestLicenses": [
         {
           "path": "package.json",
-          "license": "AGPL-3.0-only"
+          "license": "MIT"
         }
       ],
-      "readmeCodeSha256": "0e34b226bbf60e571266d643482b071b4db57e64a6f7f4f545ac955af098a870",
+      "readmeCodeSha256": "c8f460b66daed4db6d1a674df38eb7d85f62a3a98aeea4ce1fd1a1124a9b9537",
       "visual": {
-        "kind": "image",
-        "path": "docs/vextessera/model-reader.png"
+        "kind": "text",
+        "reason": "The README points to the live interactive sandbox and downloadable web release."
       }
     },
     {
@@ -549,6 +385,98 @@
       }
     },
     {
+      "repository": "styayur/publishing-workbench",
+      "repositoryId": 1409472340,
+      "licenseSpdx": "AGPL-3.0",
+      "licenseSha": "0ad25db4bd1d86c452db3f9602ccdbe172438f52",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "README.zh-CN.md"
+      ],
+      "manifestLicenses": [
+        {
+          "path": "package.json",
+          "license": "AGPL-3.0-only"
+        }
+      ],
+      "readmeCodeSha256": "12bb02f9a1e9c32455468768435c8d37e1cfece189ad984c47fc4eeb085e41ea",
+      "visual": {
+        "kind": "image",
+        "path": "docs/assets/desktop-preview-v0.2.1.png"
+      }
+    },
+    {
+      "repository": "styayur/rhizomaybor",
+      "repositoryId": 1399208491,
+      "licenseSpdx": "MPL-2.0",
+      "licenseSha": "ee6256cdb62a765749a71aae3abea32884301cd1",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "README.zh-CN.md",
+        "CONTRIBUTING.md"
+      ],
+      "manifestLicenses": [
+        {
+          "path": "package.json",
+          "license": "MPL-2.0"
+        }
+      ],
+      "readmeCodeSha256": "834cabb22d4652a6f4c0aa6816cfd55a282fc2d8cdf39ffdd3f800de4a202d5c",
+      "visual": {
+        "kind": "image",
+        "path": "docs/assets/editor.png"
+      }
+    },
+    {
+      "repository": "styayur/ripple",
+      "repositoryId": 1433866493,
+      "licenseSpdx": "MPL-2.0",
+      "licenseSha": "570135f7c18cc45c5a666d9370e4277c25ab08bc",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "CONTRIBUTING.md"
+      ],
+      "manifestLicenses": [
+        {
+          "path": "package.json",
+          "license": "MPL-2.0"
+        }
+      ],
+      "readmeCodeSha256": "751bc83fbb01badc55a0a3833db1de024269cf1fd6b2b31b26e1c202d0c9c933",
+      "visual": {
+        "kind": "image",
+        "path": "docs/screenshots/workspace-dark.png"
+      }
+    },
+    {
+      "repository": "styayur/siny",
+      "repositoryId": 1462484035,
+      "licenseSpdx": "AGPL-3.0",
+      "licenseSha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "LICENSE-GPL-3.0",
+        "THIRD_PARTY_NOTICES.md",
+        "Cargo.toml",
+        "crates/siny/Cargo.toml",
+        "crates/siny-core/Cargo.toml",
+        "crates/tinystt/LICENSE",
+        "crates/tinytts/LICENSE",
+        "docs/acceptance.md",
+        "docs/native-sdk.json"
+      ],
+      "manifestLicenses": [],
+      "readmeCodeSha256": "e603d7aece3e1e0018eb9237af44fb7f8cf3b9e52133776f5f186e371df3fb8e",
+      "visual": {
+        "kind": "text",
+        "reason": "Reviewed source/build and offline model instructions for the Windows x64 alpha; README references no screenshot. No fabricated UI visual, device acceptance or legacy replacement claim."
+      }
+    },
+    {
       "repository": "styayur/Skimmer-Scraper",
       "repositoryId": 1450106896,
       "licenseSpdx": "AGPL-3.0",
@@ -568,6 +496,39 @@
       "visual": {
         "kind": "image",
         "path": "docs/game-off/en-US-title.png"
+      }
+    },
+    {
+      "repository": "styayur/styayur",
+      "repositoryId": 1398635384,
+      "licenseSpdx": "CC-BY-4.0",
+      "licenseSha": "ac354f4cd1008bf46233aed5312cb3d7acb4f910",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE"
+      ],
+      "manifestLicenses": [],
+      "readmeCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "visual": {
+        "kind": "not-required",
+        "reason": "Profile/redirect or preserved historical guide."
+      }
+    },
+    {
+      "repository": "styayur/styayur.github.io",
+      "repositoryId": 1362258046,
+      "licenseSpdx": "GPL-3.0",
+      "licenseSha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "README.zh-CN.md"
+      ],
+      "manifestLicenses": [],
+      "readmeCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "visual": {
+        "kind": "not-required",
+        "reason": "Profile/redirect or preserved historical guide."
       }
     },
     {
@@ -594,28 +555,142 @@
       }
     },
     {
-      "repository": "styayur/siny",
-      "repositoryId": 1462484035,
+      "repository": "styayur/TinySTT",
+      "repositoryId": 1402067510,
       "licenseSpdx": "AGPL-3.0",
       "licenseSha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
       "requiredFiles": [
         "README.md",
         "LICENSE",
-        "LICENSE-GPL-3.0",
-        "THIRD_PARTY_NOTICES.md",
-        "Cargo.toml",
-        "crates/siny/Cargo.toml",
-        "crates/siny-core/Cargo.toml",
-        "crates/tinystt/LICENSE",
-        "crates/tinytts/LICENSE",
-        "docs/acceptance.md",
-        "docs/native-sdk.json"
+        "README.zh-CN.md",
+        "CONTRIBUTING.md"
       ],
       "manifestLicenses": [],
-      "readmeCodeSha256": "e603d7aece3e1e0018eb9237af44fb7f8cf3b9e52133776f5f186e371df3fb8e",
+      "readmeCodeSha256": "95267741e993ba5d0f491cf628a9b5de9ade3224b14173da0f5d026ca1ab8c8d",
       "visual": {
         "kind": "text",
-        "reason": "Reviewed source/build and offline model instructions for the Windows x64 alpha; README references no screenshot. No fabricated UI visual, device acceptance or legacy replacement claim."
+        "reason": "CLI output, documented workflow or upstream artwork; no invented runtime screenshot required."
+      }
+    },
+    {
+      "repository": "styayur/TinyTTS",
+      "repositoryId": 1392894388,
+      "licenseSpdx": "GPL-3.0",
+      "licenseSha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "README.zh-CN.md",
+        "CONTRIBUTING.md"
+      ],
+      "manifestLicenses": [],
+      "readmeCodeSha256": "dcdef34720b570b7d58a7bc524b41b872f267499d1bf03de8c160963a1a26cca",
+      "visual": {
+        "kind": "image",
+        "path": "docs/assets/tinytts.png"
+      }
+    },
+    {
+      "repository": "styayur/trucli",
+      "repositoryId": 1431300746,
+      "licenseSpdx": "AGPL-3.0",
+      "licenseSha": "fe6b9036ba1818c79c15f802a586a9711ece2b97",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "README_zh-CN.md",
+        "CONTRIBUTING.md"
+      ],
+      "manifestLicenses": [],
+      "readmeCodeSha256": "38c19da49a23a33b83862e1b9cb76a582c8b5359842524176f38c6dfde778e53",
+      "visual": {
+        "kind": "text",
+        "reason": "Source and documented CLI or development workflows; no fabricated runtime screenshot or native acceptance claim."
+      }
+    },
+    {
+      "repository": "styayur/V2Wpro",
+      "repositoryId": 1473960218,
+      "licenseSpdx": "MIT",
+      "licenseSha": "f3becaaa569c23e0358c1636e19b0f74e2be9e61",
+      "requiredFiles": [
+        "README.md",
+        "README.zh-CN.md",
+        "LICENSE",
+        "CHANGELOG.md",
+        "SECURITY.md",
+        "package.json",
+        "package-lock.json"
+      ],
+      "manifestLicenses": [
+        {
+          "path": "package.json",
+          "license": "MIT"
+        }
+      ],
+      "readmeCodeSha256": "6a032d2bb35d1d1b744dbebcd2eb16395e428bde342fe7df6cd0026189d1eca5",
+      "visual": {
+        "kind": "text",
+        "reason": "The README points to the public play site and historical recordings."
+      }
+    },
+    {
+      "repository": "styayur/vextessera",
+      "repositoryId": 1393107744,
+      "licenseSpdx": "AGPL-3.0",
+      "licenseSha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "README.zh-CN.md",
+        "CONTRIBUTING.md"
+      ],
+      "manifestLicenses": [
+        {
+          "path": "package.json",
+          "license": "AGPL-3.0-only"
+        }
+      ],
+      "readmeCodeSha256": "0e34b226bbf60e571266d643482b071b4db57e64a6f7f4f545ac955af098a870",
+      "visual": {
+        "kind": "image",
+        "path": "docs/vextessera/model-reader.png"
+      }
+    },
+    {
+      "repository": "styayur/whinset",
+      "repositoryId": 1378504882,
+      "licenseSpdx": "MIT",
+      "licenseSha": "02a545a1ed1e229c8be5785d3cd32ef7766b4209",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "docs/README.zh-CN.md",
+        "CONTRIBUTING.md"
+      ],
+      "manifestLicenses": [],
+      "readmeCodeSha256": "12669c9e3b36ff4df9dc1bd1d2d92907686f9ca708dbfdadeb336023e51835ff",
+      "visual": {
+        "kind": "text",
+        "reason": "CLI output, documented workflow or upstream artwork; no invented runtime screenshot required."
+      }
+    },
+    {
+      "repository": "styayur/wutnet",
+      "repositoryId": 1409885379,
+      "licenseSpdx": "MIT",
+      "licenseSha": "69a72e050e0e1cc11bcdc4a7fdd5923b2a218b1a",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "docs/README.zh-CN.md",
+        "CONTRIBUTING.md"
+      ],
+      "manifestLicenses": [],
+      "readmeCodeSha256": "7ecd089bbbee16506c32cfecc338a88996697636bd7d832d25e4a6062bf216ad",
+      "visual": {
+        "kind": "text",
+        "reason": "CLI output, documented workflow or upstream artwork; no invented runtime screenshot required."
       }
     }
   ],
