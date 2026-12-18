@@ -39,7 +39,7 @@
         "CONTRIBUTING.md"
       ],
       "manifestLicenses": [],
-      "readmeCodeSha256": "25032d08240e77de8987d4f8e00470bfcefcca55645ba31cffb3963e874b9514",
+      "readmeCodeSha256": "fd27ad4a12191e2d9dba3cd0a354e75b725d6153e16143cd077e49fb2ee148bd",
       "visual": {
         "kind": "text",
         "reason": "CLI output, documented workflow or upstream artwork; no invented runtime screenshot required."
@@ -75,7 +75,7 @@
         "CONTRIBUTING.md"
       ],
       "manifestLicenses": [],
-      "readmeCodeSha256": "17d73c2fa86042ebd8f6224ffdaeb1d6ba0cb48b1ecbec1def980486da57cbe4",
+      "readmeCodeSha256": "d40865d472d2853a6c38a66c0a29b4cac0cec70a2a5b5b4371bbaa898d7a953c",
       "visual": {
         "kind": "image",
         "path": "docs/assets/desktop-trace-v1.png"
@@ -98,7 +98,7 @@
           "license": "MPL-2.0"
         }
       ],
-      "readmeCodeSha256": "ec0108c57d7195f2727f123c6747d0a3ed8856538a53baed71a72be5be1991f0",
+      "readmeCodeSha256": "1140e8f8e085a889ccc6c758d95bbd45dea22036abe74c6ffb4dd0c3d800b376",
       "visual": {
         "kind": "image",
         "path": "docs/evidence/live-feeds.png"
@@ -224,7 +224,7 @@
           "license": "MPL-2.0"
         }
       ],
-      "readmeCodeSha256": "50b84911ad14e29f626b8bcc51627fa367bdec4be97d578e8e99b01f1c09a911",
+      "readmeCodeSha256": "6c571a46bad8b18e0803b67e5e34bec863bb8a14d316d512bbf0ce994df84f16",
       "visual": {
         "kind": "text",
         "reason": "CLI output, documented workflow or upstream artwork; no invented runtime screenshot required."
@@ -277,7 +277,7 @@
         "CONTRIBUTING.md"
       ],
       "manifestLicenses": [],
-      "readmeCodeSha256": "652fe55355b2bd7c1dcbcc4e111fb42f0c66b365eb48cac37ef5f30cf24b8307",
+      "readmeCodeSha256": "98d08309bb61f1032e3c7ff2cf2000dab81f51fa104c5c1100fcc3ff5c3fdb5a",
       "visual": {
         "kind": "image",
         "path": "docs/screenshot.png"
@@ -296,7 +296,7 @@
         "CONTRIBUTING.md"
       ],
       "manifestLicenses": [],
-      "readmeCodeSha256": "11ee4ac4a8b64bd86db2c3c20699ce3709a858903015bc6a225f0d523f5c6045",
+      "readmeCodeSha256": "c16c250409b6f2bfaf395a2cc0df3fb35a6e077cd9adb8092ec018ecb67f8d5c",
       "visual": {
         "kind": "image",
         "path": "docs/assets/extension-settings-v0.2.0-alpha.1.png"
@@ -400,7 +400,7 @@
           "license": "AGPL-3.0-only"
         }
       ],
-      "readmeCodeSha256": "12bb02f9a1e9c32455468768435c8d37e1cfece189ad984c47fc4eeb085e41ea",
+      "readmeCodeSha256": "c6a6eb383ebf939e8999c795bff17ef75252b31e8a39afae786d582b29e2b080",
       "visual": {
         "kind": "image",
         "path": "docs/assets/desktop-preview-v0.2.1.png"
@@ -423,7 +423,7 @@
           "license": "MPL-2.0"
         }
       ],
-      "readmeCodeSha256": "834cabb22d4652a6f4c0aa6816cfd55a282fc2d8cdf39ffdd3f800de4a202d5c",
+      "readmeCodeSha256": "1d318a7467b094f2ea6ec3d33b778a1b62df1e4efd31bd82d89901bcbd3581da",
       "visual": {
         "kind": "image",
         "path": "docs/assets/editor.png"
@@ -492,7 +492,7 @@
           "license": "AGPL-3.0-only"
         }
       ],
-      "readmeCodeSha256": "fa312c3f91464ea11bf53ebfa303d5fdcf939a18c4627c63323a2e114cbc6d8a",
+      "readmeCodeSha256": "4e6e273b44cc5d9ce240a9ecbc98ac14011e9e62b2af9461f1731ee457c3de8a",
       "visual": {
         "kind": "image",
         "path": "docs/game-off/en-US-title.png"
@@ -651,7 +651,7 @@
           "license": "AGPL-3.0-only"
         }
       ],
-      "readmeCodeSha256": "0e34b226bbf60e571266d643482b071b4db57e64a6f7f4f545ac955af098a870",
+      "readmeCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "visual": {
         "kind": "image",
         "path": "docs/vextessera/model-reader.png"
