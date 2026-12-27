@@ -1,10 +1,12 @@
 # License Policy
 
+[Portfolio policy](https://github.com/styayur/portfolio-governance/blob/main/LICENSE_POLICY.md) and [public decisions](https://github.com/styayur/portfolio-governance/blob/main/docs/licensing/matrix.zh-CN.md) track current AGPL-first governance. Check the exact version and file grants before redistribution.
+
 styayur chooses licenses by each project's use and existing rights, not by
 visual uniformity. This policy guides decisions; it does not override a
 repository's LICENSE, contributor grant or third-party terms.
 
-- **Applications (full apps / self-hostable services)** — strong copyleft: AGPL-3.0-only or GPL-3.0-or-later.
+- **Applications (full apps / self-hostable services)** — prefer AGPL-3.0-only for new work and preserve existing later-version grants.
 - **Reusable engines / frameworks / libraries** — MPL-2.0.
 - **Developer infrastructure / protocol / integration runtime** — Apache-2.0.
 - **Small scripts / automation** — MIT.
@@ -41,7 +43,7 @@ project-specific terms.
   those directories. This software-specific grant does not relicense prose or
   revoke any earlier grants.
 
-The [public decision register](docs/LICENSE_GOVERNANCE.md) links the repositories
+The [historical decision register](docs/LICENSE_GOVERNANCE.md) links the repositories
 and records preservation/correction decisions. Private reviews stay private.
 
 ## Review before changing a license
