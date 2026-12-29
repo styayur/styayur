@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "owner": "styayur",
-  "reviewedAt": "2026-11-19",
+  "reviewedAt": "2026-12-29",
   "repositories": [
     {
       "repository": "styayur/calligra",
@@ -28,7 +28,7 @@
       "npmDirectory": "apps/web"
     },
     {
-      "repository": "styayur/codeforge-engine",
+      "repository": "styayur/Ergondesu",
       "repositoryId": 1400085574,
       "licenseSpdx": "Apache-2.0",
       "licenseSha": "8fc9b81b7396973e2342c8596a5ee8a6dfa1c7b3",
@@ -39,14 +39,14 @@
         "CONTRIBUTING.md"
       ],
       "manifestLicenses": [],
-      "readmeCodeSha256": "fd27ad4a12191e2d9dba3cd0a354e75b725d6153e16143cd077e49fb2ee148bd",
+      "readmeCodeSha256": "b1f5bd8f0e6f71f045f64d1b350680e52be231c2666eaf7b22cc721f70414a41",
       "visual": {
         "kind": "text",
         "reason": "CLI output, documented workflow or upstream artwork; no invented runtime screenshot required."
       }
     },
     {
-      "repository": "styayur/codex-mode-switcher",
+      "repository": "styayur/cdswitch",
       "repositoryId": 1403467202,
       "licenseSpdx": "MIT",
       "licenseSha": "02a545a1ed1e229c8be5785d3cd32ef7766b4209",
@@ -57,14 +57,14 @@
         "CONTRIBUTING.md"
       ],
       "manifestLicenses": [],
-      "readmeCodeSha256": "7ace813cbbd9c72ca9128effb959c5e0e33a6bd1a31c452b9f17b26788829123",
+      "readmeCodeSha256": "4875d5b26b04b809d765022a4f75ebb4a1924e8718a2a240f08a5211e76ecbfc",
       "visual": {
         "kind": "text",
         "reason": "CLI output, documented workflow or upstream artwork; no invented runtime screenshot required."
       }
     },
     {
-      "repository": "styayur/developer-security-workspace",
+      "repository": "styayur/compoto",
       "repositoryId": 1388710049,
       "licenseSpdx": "AGPL-3.0",
       "licenseSha": "4a58c382f41858a22329ac960f6ab6b2b9a4ac33",
@@ -74,8 +74,13 @@
         "README.zh-CN.md",
         "CONTRIBUTING.md"
       ],
-      "manifestLicenses": [],
-      "readmeCodeSha256": "d40865d472d2853a6c38a66c0a29b4cac0cec70a2a5b5b4371bbaa898d7a953c",
+      "manifestLicenses": [
+        {
+          "path": "package.json",
+          "license": "AGPL-3.0-only"
+        }
+      ],
+      "readmeCodeSha256": "e1f3f74d31f249c89d7e36925c2b416e3ee15e8575c489edb3299c85d4d600dd",
       "visual": {
         "kind": "image",
         "path": "docs/assets/desktop-trace-v1.png"
@@ -98,10 +103,10 @@
           "license": "MPL-2.0"
         }
       ],
-      "readmeCodeSha256": "1140e8f8e085a889ccc6c758d95bbd45dea22036abe74c6ffb4dd0c3d800b376",
+      "readmeCodeSha256": "5a49f382952dda3e454a96f4cec80f3f54d50c7279bba8f402de1b5bf507b1cd",
       "visual": {
         "kind": "image",
-        "path": "docs/evidence/live-feeds.png"
+        "path": "docs/acceptance/v0.3.0/desktop.png"
       }
     },
     {
@@ -139,10 +144,10 @@
         "CONTRIBUTING.md"
       ],
       "manifestLicenses": [],
-      "readmeCodeSha256": "6ac02a7a32c86bda41c89b57d135789e93248b7a4b75aa56330c58ce0fff3363",
+      "readmeCodeSha256": "238312caf834df73cae2a35b61eef8c66f9a02969d2ddab70f19415bc7dc5081",
       "visual": {
         "kind": "image",
-        "path": "docs/images/native-frontier.png"
+        "path": "docs/images/lucidity/window.png"
       },
       "npmDirectory": "apps/desktop"
     },
@@ -183,7 +188,7 @@
           "license": "AGPL-3.0-only"
         }
       ],
-      "readmeCodeSha256": "bf06932fa4e2ca7527f194f12cadac9ff523e97fc2ae300c5128bb3ae1e0925e",
+      "readmeCodeSha256": "8c00d7132d68168e98d1d811b25277c4ff82d1a73e26638c1a66e9639d013ca6",
       "visual": {
         "kind": "text",
         "reason": "The README points to the live static Lab and builder."
@@ -204,11 +209,11 @@
       "readmeCodeSha256": "9b0a75226aa38fc218f77e3f27895b5e3b5311f4163714e42bf44414aa04eb0c",
       "visual": {
         "kind": "image",
-        "path": "docs/screenshots/android-3.3.2-native-dashboard-fixture.png"
+        "path": "docs/screenshots/android-3.6.0-dashboard-fixture.png"
       }
     },
     {
-      "repository": "styayur/local-context-engine",
+      "repository": "styayur/AnamaAura",
       "repositoryId": 1399679894,
       "licenseSpdx": "MPL-2.0",
       "licenseSha": "ee6256cdb62a765749a71aae3abea32884301cd1",
@@ -216,7 +221,8 @@
         "README.md",
         "LICENSE",
         "README.zh-CN.md",
-        "CONTRIBUTING.md"
+        "CONTRIBUTING.md",
+        "Cargo.toml"
       ],
       "manifestLicenses": [
         {
@@ -224,7 +230,7 @@
           "license": "MPL-2.0"
         }
       ],
-      "readmeCodeSha256": "6c571a46bad8b18e0803b67e5e34bec863bb8a14d316d512bbf0ce994df84f16",
+      "readmeCodeSha256": "842d4d04de9033ca72d033fb72fff883b9acd6501db7c7482b4ac2fd94b32c91",
       "visual": {
         "kind": "text",
         "reason": "CLI output, documented workflow or upstream artwork; no invented runtime screenshot required."
@@ -260,10 +266,10 @@
         "README.zh-CN.md"
       ],
       "manifestLicenses": [],
-      "readmeCodeSha256": "1bdcf3760efd46918e37d8f958c1f0edf2ddfc63a5f54d8fa3ee2cea6dff6bf4",
+      "readmeCodeSha256": "0a0bada7213ff6755eab2a85000400cc555aa437263297820ca3225e0eca56c3",
       "visual": {
-        "kind": "text",
-        "reason": "Source and documented CLI or development workflows; no fabricated runtime screenshot or native acceptance claim."
+        "kind": "image",
+        "path": "docs/tray.png"
       }
     },
     {
@@ -323,19 +329,22 @@
     {
       "repository": "styayur/pearlite727",
       "repositoryId": 1478679482,
-      "licenseSpdx": "NOASSERTION",
-      "licenseSha": "1c66b163627279553f7870f561fb9c0098670e35",
+      "licenseSpdx": "AGPL-3.0",
+      "licenseSha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
       "requiredFiles": [
         "README.md",
         "LICENSE",
         "CHANGELOG.md",
         "package.json",
-        "package-lock.json"
+        "package-lock.json",
+        "LICENSING.md",
+        "licensing.json",
+        "LICENSES/MIT.txt"
       ],
       "manifestLicenses": [
         {
           "path": "package.json",
-          "license": "MIT"
+          "license": "AGPL-3.0-only"
         }
       ],
       "readmeCodeSha256": "c8f460b66daed4db6d1a674df38eb7d85f62a3a98aeea4ce1fd1a1124a9b9537",
@@ -347,18 +356,21 @@
     {
       "repository": "styayur/petite-grace",
       "repositoryId": 1451642496,
-      "licenseSpdx": "MIT",
-      "licenseSha": "815fc00be2c63d3f41475982378e253dd732b9b8",
+      "licenseSpdx": "AGPL-3.0",
+      "licenseSha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
       "requiredFiles": [
         "README.md",
         "LICENSE",
         "CONTRIBUTING.md",
-        "THIRD_PARTY_NOTICES.md"
+        "THIRD_PARTY_NOTICES.md",
+        "LICENSING.md",
+        "licensing.json",
+        "LICENSES/MIT.txt"
       ],
       "manifestLicenses": [
         {
           "path": "package.json",
-          "license": "MIT"
+          "license": "AGPL-3.0-only"
         }
       ],
       "readmeCodeSha256": "fdb80142ed831d3d8833e4d31fb4794a28b94b985faf5b5e53e8034aa3af4932",
@@ -368,24 +380,28 @@
       }
     },
     {
-      "repository": "styayur/portfolio-governance",
+      "repository": "styayur/pfgav",
       "repositoryId": 1449400406,
-      "licenseSpdx": "MIT",
-      "licenseSha": "02a545a1ed1e229c8be5785d3cd32ef7766b4209",
+      "licenseSpdx": "NOASSERTION",
+      "licenseSha": "54a63532fd2c52207b27b27548431260df34a26d",
       "requiredFiles": [
         "README.md",
         "LICENSE",
-        "CONTRIBUTING.md"
+        "CONTRIBUTING.md",
+        "LICENSE_POLICY.md",
+        "LICENSES/MIT.txt",
+        "LICENSES/AGPL-3.0-only.txt",
+        "LICENSES/CC-BY-SA-4.0.txt"
       ],
       "manifestLicenses": [],
-      "readmeCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "readmeCodeSha256": "18955405e07b0cae669341c9e7438cc656167f7415df1190f2402caf66b3d949",
       "visual": {
         "kind": "text",
         "reason": "Public governance automation and documented native controls; no product UI screenshot or runtime acceptance claim."
       }
     },
     {
-      "repository": "styayur/publishing-workbench",
+      "repository": "styayur/suseng",
       "repositoryId": 1409472340,
       "licenseSpdx": "AGPL-3.0",
       "licenseSha": "0ad25db4bd1d86c452db3f9602ccdbe172438f52",
@@ -400,10 +416,10 @@
           "license": "AGPL-3.0-only"
         }
       ],
-      "readmeCodeSha256": "c6a6eb383ebf939e8999c795bff17ef75252b31e8a39afae786d582b29e2b080",
+      "readmeCodeSha256": "1c2bc4f939d0a257482aacb0cd4036c1dbf2b6127b6cdf9cdfd97ae9f50d5165",
       "visual": {
         "kind": "image",
-        "path": "docs/assets/desktop-preview-v0.2.1.png"
+        "path": "docs/assets/schedule.png"
       }
     },
     {
@@ -423,10 +439,10 @@
           "license": "MPL-2.0"
         }
       ],
-      "readmeCodeSha256": "1d318a7467b094f2ea6ec3d33b778a1b62df1e4efd31bd82d89901bcbd3581da",
+      "readmeCodeSha256": "d94fd698039cbb10f22d485402d44ae2b24e90499523b68599d12c129a651df2",
       "visual": {
         "kind": "image",
-        "path": "docs/assets/editor.png"
+        "path": "docs/assets/expressivity.png"
       }
     },
     {
@@ -445,10 +461,10 @@
           "license": "MPL-2.0"
         }
       ],
-      "readmeCodeSha256": "751bc83fbb01badc55a0a3833db1de024269cf1fd6b2b31b26e1c202d0c9c933",
+      "readmeCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "visual": {
         "kind": "image",
-        "path": "docs/screenshots/workspace-dark.png"
+        "path": "docs/screenshots/web-0.3.png"
       }
     },
     {
@@ -548,10 +564,10 @@
           "license": "MIT"
         }
       ],
-      "readmeCodeSha256": "e504fb070606b0ad2af19e5f8e5c1caa378afb015b7bd64b4ce352ea7411ebc1",
+      "readmeCodeSha256": "509c980a4ee930ccf271d222750b532059242b62ab0f7f715b48b277cfa5f6f2",
       "visual": {
         "kind": "image",
-        "path": "docs/assets/v0.6-web-desktop.png"
+        "path": "docs/assets/showcase/hero.webp"
       }
     },
     {
@@ -601,8 +617,13 @@
         "README_zh-CN.md",
         "CONTRIBUTING.md"
       ],
-      "manifestLicenses": [],
-      "readmeCodeSha256": "38c19da49a23a33b83862e1b9cb76a582c8b5359842524176f38c6dfde778e53",
+      "manifestLicenses": [
+        {
+          "path": "package.json",
+          "license": "AGPL-3.0-only"
+        }
+      ],
+      "readmeCodeSha256": "30b60842910a4068826cb96227b973db978a5d34f010f13393458fc63cacaa94",
       "visual": {
         "kind": "text",
         "reason": "Source and documented CLI or development workflows; no fabricated runtime screenshot or native acceptance claim."
@@ -620,12 +641,16 @@
         "CHANGELOG.md",
         "SECURITY.md",
         "package.json",
-        "package-lock.json"
+        "package-lock.json",
+        "LICENSING.md",
+        "licensing.json",
+        "web/LICENSE",
+        "stream/LICENSE"
       ],
       "manifestLicenses": [
         {
           "path": "package.json",
-          "license": "MIT"
+          "license": "AGPL-3.0-only AND MIT"
         }
       ],
       "readmeCodeSha256": "6a032d2bb35d1d1b744dbebcd2eb16395e428bde342fe7df6cd0026189d1eca5",
@@ -658,7 +683,7 @@
       }
     },
     {
-      "repository": "styayur/whinset",
+      "repository": "styayur/cangeq",
       "repositoryId": 1378504882,
       "licenseSpdx": "MIT",
       "licenseSha": "02a545a1ed1e229c8be5785d3cd32ef7766b4209",
@@ -666,10 +691,11 @@
         "README.md",
         "LICENSE",
         "docs/README.zh-CN.md",
-        "CONTRIBUTING.md"
+        "CONTRIBUTING.md",
+        "README.zh-CN.md"
       ],
       "manifestLicenses": [],
-      "readmeCodeSha256": "12669c9e3b36ff4df9dc1bd1d2d92907686f9ca708dbfdadeb336023e51835ff",
+      "readmeCodeSha256": "661fea64d86f7af634d028d12e97b435d97cd1d6b5694617520fc861063bb314",
       "visual": {
         "kind": "text",
         "reason": "CLI output, documented workflow or upstream artwork; no invented runtime screenshot required."
@@ -687,10 +713,284 @@
         "CONTRIBUTING.md"
       ],
       "manifestLicenses": [],
-      "readmeCodeSha256": "7ecd089bbbee16506c32cfecc338a88996697636bd7d832d25e4a6062bf216ad",
+      "readmeCodeSha256": "663c130529f6fe5ab248bd23297b35c32baa55103c1fc19631e2d7f763a1adec",
       "visual": {
         "kind": "text",
         "reason": "CLI output, documented workflow or upstream artwork; no invented runtime screenshot required."
+      }
+    },
+    {
+      "repository": "styayur/Caligura",
+      "repositoryId": 1513516684,
+      "licenseSpdx": "GPL-3.0",
+      "licenseSha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "README.zh-CN.md",
+        "CONTRIBUTING.md",
+        "package.json"
+      ],
+      "manifestLicenses": [
+        {
+          "path": "package.json",
+          "license": "GPL-3.0-or-later"
+        }
+      ],
+      "readmeCodeSha256": "315319f88572fd4f0bd95beba3656e3b6919e1b89251f0b6bc0afbba5cfaa985",
+      "visual": {
+        "kind": "text",
+        "reason": "The README links to the PDF workbench and documents conversion commands."
+      }
+    },
+    {
+      "repository": "styayur/chat-exportable",
+      "repositoryId": 1504631712,
+      "licenseSpdx": "AGPL-3.0",
+      "licenseSha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "README.zh-CN.md",
+        "CONTRIBUTING.md",
+        "package.json"
+      ],
+      "manifestLicenses": [
+        {
+          "path": "package.json",
+          "license": "AGPL-3.0-only"
+        }
+      ],
+      "readmeCodeSha256": "9fb22c7b8f0931f35ea6311e83b4c7da138741f3bb3e14cbdb8d4899909b4689",
+      "visual": {
+        "kind": "text",
+        "reason": "The app and the local development server are linked directly."
+      }
+    },
+    {
+      "repository": "styayur/chat-exportable-beta",
+      "repositoryId": 1512582329,
+      "licenseSpdx": null,
+      "licenseSha": null,
+      "requiredFiles": [
+        "README.md",
+        "LICENSING.md"
+      ],
+      "manifestLicenses": [],
+      "readmeCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "visual": {
+        "kind": "text",
+        "reason": "The archived preview is a separate Pages entry point with its own licensing record."
+      }
+    },
+    {
+      "repository": "styayur/Entomarium",
+      "repositoryId": 1512623118,
+      "licenseSpdx": "AGPL-3.0",
+      "licenseSha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "CONTRIBUTING.md",
+        "LICENSE-CONTENT",
+        "LICENSE-DATA",
+        "app/package.json"
+      ],
+      "manifestLicenses": [],
+      "readmeCodeSha256": "6ea950b956120d6e59afeb057d32293e2ea6dad7a6a33f8c40935f62365046ea",
+      "visual": {
+        "kind": "text",
+        "reason": "The collection, identification workbench and dataset evidence are direct entry points."
+      },
+      "npmDirectory": "app"
+    },
+    {
+      "repository": "styayur/gtk-rs-core",
+      "repositoryId": 1501881713,
+      "licenseSpdx": "MIT",
+      "licenseSha": "64a801a7baf36086abdeef709e60b2c062d584d1",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "Cargo.toml",
+        ".gitmodules"
+      ],
+      "manifestLicenses": [],
+      "readmeCodeSha256": "66f31df4139b39c4051bfea99472ec5610d73886df8c090d80500c97fadba2c7",
+      "visual": {
+        "kind": "text",
+        "reason": "The gtk-rs/gtk-rs-core fork documents bindings and code generation."
+      }
+    },
+    {
+      "repository": "styayur/matsh",
+      "repositoryId": 1512384641,
+      "licenseSpdx": "NOASSERTION",
+      "licenseSha": "cfe1a79ed13d3d1d5933a6da0222255ac25a9c23",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "README.zh.md",
+        "package.json",
+        "NOTICE"
+      ],
+      "manifestLicenses": [
+        {
+          "path": "package.json",
+          "license": "MIT"
+        }
+      ],
+      "readmeCodeSha256": "30bfa18a6451301b3e3460be9765691f91d965747f78dfc221ef64e7f719e9b7",
+      "visual": {
+        "kind": "text",
+        "reason": "The library links directly to an interactive chapter and explains the language coverage."
+      }
+    },
+    {
+      "repository": "styayur/mzkpi",
+      "repositoryId": 1498946961,
+      "licenseSpdx": "MIT",
+      "licenseSha": "02a545a1ed1e229c8be5785d3cd32ef7766b4209",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "README.zh-CN.md",
+        "Cargo.toml"
+      ],
+      "manifestLicenses": [],
+      "readmeCodeSha256": "c41725dfbb1cfabf87da4961f8fdfd2c26011cf437008e158547033f76afea60",
+      "visual": {
+        "kind": "text",
+        "reason": "The terminal interface is shown through local command examples."
+      }
+    },
+    {
+      "repository": "styayur/OPin",
+      "repositoryId": 1495135856,
+      "licenseSpdx": "AGPL-3.0",
+      "licenseSha": "0c97efd25b5974b974ed9a8a18207bc4f55bb338",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "README.zh-CN.md",
+        "pyproject.toml"
+      ],
+      "manifestLicenses": [],
+      "readmeCodeSha256": "6e8344953763c9aaa808f19f7f4e383e5c7f1a17408276474555498c088bedfd",
+      "visual": {
+        "kind": "text",
+        "reason": "The portal, data export, feed and calendar are linked directly."
+      }
+    },
+    {
+      "repository": "styayur/purqiek",
+      "repositoryId": 1492906477,
+      "licenseSpdx": "Apache-2.0",
+      "licenseSha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "README.zh-CN.md",
+        "CONTRIBUTING.md",
+        "package.json"
+      ],
+      "manifestLicenses": [
+        {
+          "path": "package.json",
+          "license": "Apache-2.0"
+        }
+      ],
+      "readmeCodeSha256": "0030da100fadbeedf9625248ccb73093272ae6c48932cff9369079ee5102cf3b",
+      "visual": {
+        "kind": "text",
+        "reason": "The installation and validation steps describe the browser extension."
+      }
+    },
+    {
+      "repository": "styayur/sherpa-onnx",
+      "repositoryId": 1501805191,
+      "licenseSpdx": "Apache-2.0",
+      "licenseSha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE"
+      ],
+      "manifestLicenses": [],
+      "readmeCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "visual": {
+        "kind": "text",
+        "reason": "The k2-fsa/sherpa-onnx fork retains upstream links and external artwork."
+      }
+    },
+    {
+      "repository": "styayur/three-mesh-bvh",
+      "repositoryId": 1501847208,
+      "licenseSpdx": "MIT",
+      "licenseSha": "1ef1648d29324453fcd04a27bb8c6e385f6807c8",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "CONTRIBUTING.md",
+        "package.json"
+      ],
+      "manifestLicenses": [
+        {
+          "path": "package.json",
+          "license": "MIT"
+        }
+      ],
+      "readmeCodeSha256": "25068b5ee699d88d0b944da8e81216fd88391f6591aa206c7cb69ed124359aac",
+      "visual": {
+        "kind": "image",
+        "path": "docs/example-sm.gif"
+      }
+    },
+    {
+      "repository": "styayur/wumen",
+      "repositoryId": 1490898098,
+      "licenseSpdx": "AGPL-3.0",
+      "licenseSha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "README.zh-CN.md",
+        "CONTRIBUTING.md",
+        "package.json"
+      ],
+      "manifestLicenses": [
+        {
+          "path": "package.json",
+          "license": "AGPL-3.0-only"
+        }
+      ],
+      "readmeCodeSha256": "28dfce416ed148099edfa31938e7f43a8ccb449d68a0267e5254e4c217d22c47",
+      "visual": {
+        "kind": "image",
+        "path": "docs/testing/screenshots/alpha2-popup-main.png"
+      }
+    },
+    {
+      "repository": "styayur/zakruor",
+      "repositoryId": 1492901801,
+      "licenseSpdx": "Apache-2.0",
+      "licenseSha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "requiredFiles": [
+        "README.md",
+        "LICENSE",
+        "README.zh-CN.md",
+        "CONTRIBUTING.md",
+        "package.json"
+      ],
+      "manifestLicenses": [
+        {
+          "path": "package.json",
+          "license": "Apache-2.0"
+        }
+      ],
+      "readmeCodeSha256": "1842db4e20496ff1f491e54c997eaebae99659093f09bc38941fec69a1aa2802",
+      "visual": {
+        "kind": "text",
+        "reason": "The SDK and command-line examples describe the calendar conversion workflow."
       }
     }
   ],
