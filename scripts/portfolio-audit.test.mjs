@@ -64,6 +64,29 @@ test('public enumeration excludes private metadata and never follows a hidden ow
   assert.ok(!f.requests.some(u=>u.includes('/repos/styayur/hidden-example')));
 });
 
+test('directory links request the canonical path and still require a directory',async()=>{
+  const f=fixture({markdown:readme+'\n[Reports](docs/reports/#summary)'});
+  for (const result of [
+    {kind:'ok',status:200,data:[{name:'report.md'}]},
+    {kind:'ok',status:200,data:{type:'file'}},
+    {kind:'missing',status:404},
+    {kind:'uncertain',status:503},
+  ]) {
+    const requested=[];
+    const report=await auditPortfolio(policy,{request:async (url,options)=>{
+      if(url.includes('docs/reports')){
+        assert.equal(options.api,true);
+        requested.push(url);
+        return result;
+      }
+      return f.request(url,options);
+    }});
+    assert.deepEqual(requested,['https://api.github.com/repos/styayur/demo/contents/docs/reports']);
+    assert.equal(report.findings.length,result.kind==='missing'||result.data?.type==='file'?1:0);
+    assert.equal(report.uncertain.length,result.kind==='uncertain'?1:0);
+  }
+});
+
 test('clean public fixture passes and missing README produces a concrete finding',async()=>{
   const clean=await auditPortfolio(policy,fixture());
   assert.equal(clean.findings.length,0);
