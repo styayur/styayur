@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "owner": "styayur",
-  "reviewedAt": "2026-12-29",
+  "reviewedAt": "2026-12-30",
   "repositories": [
     {
       "repository": "styayur/calligra",
@@ -347,7 +347,7 @@
           "license": "AGPL-3.0-only"
         }
       ],
-      "readmeCodeSha256": "c8f460b66daed4db6d1a674df38eb7d85f62a3a98aeea4ce1fd1a1124a9b9537",
+      "readmeCodeSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "visual": {
         "kind": "text",
         "reason": "The README points to the live interactive sandbox and downloadable web release."
@@ -373,7 +373,7 @@
           "license": "AGPL-3.0-only"
         }
       ],
-      "readmeCodeSha256": "fdb80142ed831d3d8833e4d31fb4794a28b94b985faf5b5e53e8034aa3af4932",
+      "readmeCodeSha256": "848b0043450c86ec0322cb3195ca63cb3e42bf9facb24e38b18a93ee9a610485",
       "visual": {
         "kind": "image",
         "path": "docs/assets/screenshots/workspace.png"

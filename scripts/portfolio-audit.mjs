@@ -196,8 +196,10 @@ export async function auditPortfolio(policy,{request=createClient(),now=new Date
       else if(!/^(?:#|[a-z]+:|\/)/i.test(link)) {
         const target=decodeURIComponent(link.split(/[?#]/)[0]);
         if(target && !target.split('/').includes('..')){
-          const response=await content(name,target);
-          if(response.kind==='missing')add(name,'local-link-'+digest(target).slice(0,8),'A relative README link or image target is missing.',[evidence]);
+          // The Contents API redirects trailing slashes. Keep authenticated redirects disabled.
+          const directory=target.endsWith('/');
+          const response=await content(name,directory?target.replace(/\/+$/,''):target);
+          if(response.kind==='missing' || (directory && response.kind==='ok' && !Array.isArray(response.data)))add(name,'local-link-'+digest(target).slice(0,8),'A relative README link or image target is missing.',[evidence]);
           else if(response.kind!=='ok')uncertain(name,'relative-link',response.status);
         }
       }
