@@ -1,8 +1,8 @@
 # 作品集 README 审阅
 
-[English](README_STANDARD.md) · [账号级规范](https://github.com/styayur/portfolio-governance)
+[English](README_STANDARD.md) · [PFGAV](https://github.com/styayur/pfgav)
 
-本清单用于公开项目的文档审阅。账号个人简介保留一句话，Calligra 另维护日文入口。
+本清单用于公开项目的文档审阅。账号个人简介保留一句话，Calligra 另有日文和韩文入口。
 
 ## 首次使用
 

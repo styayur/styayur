@@ -1,6 +1,6 @@
 # Historical public license decision register
 
-[Portfolio policy](https://github.com/styayur/portfolio-governance/blob/main/LICENSE_POLICY.md) and [public decisions](https://github.com/styayur/portfolio-governance/blob/main/docs/licensing/matrix.zh-CN.md) track current AGPL-first governance. Check the exact version and file grants before redistribution.
+The [public decision register](https://github.com/styayur/pfgav/blob/main/docs/licensing/matrix.zh-CN.md) links each assessment to a particular revision. Check the exact version and file grants before redistribution.
 
 Reviewed 22-10-2026 against current LICENSE files, package declarations, license
 history and contributor records. This is a navigation/review register, not a

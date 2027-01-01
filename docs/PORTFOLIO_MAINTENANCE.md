@@ -14,7 +14,9 @@ Directory coverage and curated website release/date comparisons were retired wit
 the obsolete directory. Repository-local release/install evidence remains checked.
 
 `.github/workflows/portfolio-audit.yml` runs weekly on Monday at 02:17 UTC and
-supports manual dispatch. PRs run only offline fixtures and the maturity validator:
+supports manual dispatch. The Portfolio evidence workflow checks maturity records on pull requests.
+Changes to `scripts/`, `portfolio/` or the audit workflow itself also trigger
+the offline audit tests. Run both checks locally from the repository root.
 
 ```sh
 node scripts/validate-portfolio.mjs

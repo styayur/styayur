@@ -1,8 +1,8 @@
 # Reviewing a portfolio README
 
-[简体中文](README_STANDARD.zh-CN.md) · [Account-wide guidance](https://github.com/styayur/portfolio-governance)
+[简体中文](README_STANDARD.zh-CN.md) · [PFGAV](https://github.com/styayur/pfgav)
 
-This checklist covers public portfolio reviews. The profile itself keeps its one-line introduction. Calligra also maintains a Japanese entry point.
+This checklist covers public portfolio reviews. The profile itself keeps its one-line introduction. Calligra also maintains Japanese and Korean entry points.
 
 ## First use
 

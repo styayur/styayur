@@ -1,6 +1,6 @@
 # License Policy
 
-[Portfolio policy](https://github.com/styayur/portfolio-governance/blob/main/LICENSE_POLICY.md) and [public decisions](https://github.com/styayur/portfolio-governance/blob/main/docs/licensing/matrix.zh-CN.md) track current AGPL-first governance. Check the exact version and file grants before redistribution.
+The [public decision register](https://github.com/styayur/pfgav/blob/main/docs/licensing/matrix.zh-CN.md) links each assessment to a particular revision. Check the exact version and file grants before redistribution.
 
 styayur chooses licenses by each project's use and existing rights, not by
 visual uniformity. This policy guides decisions; it does not override a
